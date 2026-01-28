@@ -1,0 +1,23 @@
+# env
+.env
+.venv
+venv/
+
+# python
+__pycache__/
+*.pyc
+
+# dumps
+dumps/*.sql
+dumps/*.dump
+
+# playwright browsers cache
+ms-playwright/
+
+# logs
+*.log
+# IDE
+.idea/
+
+# Docker volumes
+pgdata/
